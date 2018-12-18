@@ -18,4 +18,4 @@ Somos Irene del Río, Leire Caballero y Ane Fernández y somos del grupo de drog
 
 [Diapositiva 15: Síndrome de abstinencia](https://github.com/UR-INFORM-GRADO-ENF/Drogodependencias-rehabilitacion-y-recaidas/wiki/DIAPOSITIVA-15:-S%C3%8DNDROME-DE-ABSTINENCIA)
 
-[POSTER](https://github.com/UR-INFORM-GRADO-ENF/Drogodependencias-rehabilitacion-y-recaidas/wiki/POSTER)
+[Poster](https://github.com/UR-INFORM-GRADO-ENF/Drogodependencias-rehabilitacion-y-recaidas/wiki/POSTER)
