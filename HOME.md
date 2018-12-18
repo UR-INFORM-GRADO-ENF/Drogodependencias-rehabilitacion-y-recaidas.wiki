@@ -6,8 +6,6 @@ Somos Irene del Río, Leire Caballero y Ane Fernández y somos del grupo de drog
 
 ÍNDICE
 
-[Home](https://github.com/UR-INFORM-GRADO-ENF/Drogodependencias-rehabilitacion-y-recaidas/wiki)
-
 [Artículos](https://github.com/UR-INFORM-GRADO-ENF/Drogodependencias-rehabilitacion-y-recaidas/wiki/ARTICULOS)
 
 [Diapositiva 4: Tipos de drogas](https://github.com/UR-INFORM-GRADO-ENF/Drogodependencias-rehabilitacion-y-recaidas/wiki/DIAPOSITIVA-4:-TIPOS-DE-DROGAS)
