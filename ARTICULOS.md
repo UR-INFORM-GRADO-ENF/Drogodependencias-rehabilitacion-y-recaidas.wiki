@@ -117,6 +117,7 @@ consumo de sustancias de los jóvenes españoles.
 Palabras clave: tabaco, alcohol, cannabis, drogas ilegales, adolescencia.
 
 [Árticulo 3](http://www.intersticios.es/article/view/13005/9061)
+
 UNA APROXIMACIÓN AL CONSUMO DE DROGAS EN PERSONAS CON DISCAPACIDAD:
 
 En este trabajo se presenta una revisión realizada a partir de búsquedas de referencias bibliográficas en las bases de
