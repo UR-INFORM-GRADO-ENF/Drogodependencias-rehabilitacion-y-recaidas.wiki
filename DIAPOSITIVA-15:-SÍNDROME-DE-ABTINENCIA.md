@@ -1,3 +1,4 @@
+[DIAPOSITIVA 15](https://github.com/UR-INFORM-GRADO-ENF/Drogodependencias-rehabilitacion-y-recaidas/blob/master/S%C3%8DNDROME%20DE%20ABSTINENCIA.png)
 ![SÍNDROME DE ABSTINENCIA](https://github.com/UR-INFORM-GRADO-ENF/Drogodependencias-rehabilitacion-y-recaidas/blob/master/S%C3%8DNDROME%20DE%20ABSTINENCIA.png)
 Una recaída se define como un regreso a los patrones de comportamiento de la adicción, que ya se habían superado y que conllevan el volver al uso de la sustancia. Esto suele suceder debido al síndrome de abstinencia. 
 Es frecuente oír la expresión "estar con el mono" a la hora de hablar del deseo de las personas drogodependientes al querer consumir y no poder porque no disponen de ella. Son situaciones en que estas personas están sufriendo en gran medida y experimentan una lista muy extensa de síntomas como:
