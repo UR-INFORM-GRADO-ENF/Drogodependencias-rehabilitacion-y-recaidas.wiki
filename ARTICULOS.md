@@ -1,6 +1,7 @@
 [Artículo 1](http://www.pnsd.mscbs.gob.es/profesionales/publicaciones/catalogo/bibliotecaDigital/publicaciones/pdf/Hombres-mujeres-y-drogodependencias.pdf)
 
 HOMBRES, MUJERES Y DROGODEPENDENCIAS:
+
 Durante largo tiempo, el estudio y la praxis de la ciencia en general, y de las ciencias
 sociales en particular, han estado sesgados por una mirada que obviaba la realidad y
 circunstancias de muchas personas como las mujeres, la infancia, las “minorías” étnicas o
@@ -101,6 +102,7 @@ han tenido en cuenta a la hora de identificar y explicar las diferencias y espec
 [Árticulo 2](https://idus.us.es/xmlui/bitstream/handle/11441/16955/file_1.pdf)
 
 SITUACIÓN ACTUAL DEL CONSUMO DEL SUSTANCIAS EN LOS ADOLESCENTES ESPAÑOLES: TABACO, ALCOHOL, CANNABIS Y OTRAS DROGAS ILEGALES.
+
 El hecho de que el consumo de sustancias por parte de los jóvenes sea
 un asunto de mucho interés en la sociedad ha provocado que cada vez
 existan más estudios que aportan datos sobre el tema, hasta el punto de
@@ -116,6 +118,7 @@ Palabras clave: tabaco, alcohol, cannabis, drogas ilegales, adolescencia.
 
 [Árticulo 3](http://www.intersticios.es/article/view/13005/9061)
 UNA APROXIMACIÓN AL CONSUMO DE DROGAS EN PERSONAS CON DISCAPACIDAD:
+
 En este trabajo se presenta una revisión realizada a partir de búsquedas de referencias bibliográficas en las bases de
 datos documentales de Psychinfo y Scopus, cruzando conceptos relativos al objeto de análisis, discapacidad y consumo de drogas, y tratando de sumar un criterio de priorización de la actualidad de las referencias Se han podido seleccionar un grupo de 39 documentos relevantes desde 1996 que nos han permitido acercarnos al estado de desarrollo de
 la investigación en este campo a nivel internacional. Se presentan conclusiones derivadas de los contenidos encontrados, y entre ellas cabe señalar que el problema de la drogadicción aparece de manera más acusada entre las personas
