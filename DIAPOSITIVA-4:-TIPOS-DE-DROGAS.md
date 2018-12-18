@@ -38,6 +38,7 @@ CERVEZA DE 33cl	EFECTOS TÍPICOS
 15 (0,50%)	Comatoso, respiración y latidos del corazón anestesiados, peligro de muerte.
 
 
+
 o	Barbitúricos: Se utilizan para disminuir el estrés y para inducir el sueño. Son peligrosos si se mezclan con alcohol, esto puede producir la muerte. Por ejemplo, nembutal.
 
 o	Rohypnola: Conocida como “droga de la violación”. Al mezclarlo con alcohol, inhibe toda la defensa posible de la víctima. No se puede evitar la agresión y después, no se recuerda lo ocurrido.
