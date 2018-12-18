@@ -1,0 +1,2 @@
+[Diapositiva 13](https://github.com/UR-INFORM-GRADO-ENF/Drogodependencias-rehabilitacion-y-recaidas/blob/master/POR%20QU%C3%89%20SE%20CONSUMEN%20DROGAS.png)
+![¿Por qué se consumen drogas?](https://github.com/UR-INFORM-GRADO-ENF/Drogodependencias-rehabilitacion-y-recaidas/blob/master/POR%20QU%C3%89%20SE%20CONSUMEN%20DROGAS.png)
