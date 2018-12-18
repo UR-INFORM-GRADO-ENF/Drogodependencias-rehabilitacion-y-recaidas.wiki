@@ -113,3 +113,12 @@ ser responsables tanto de la disminución o estabilización en el consumo
 de algunas sustancias como del aumento en otras. Al hilo de esta explicación, se proponen algunas recomendaciones para la prevención del
 consumo de sustancias de los jóvenes españoles.
 Palabras clave: tabaco, alcohol, cannabis, drogas ilegales, adolescencia.
+
+[Árticulo 3](http://www.intersticios.es/article/view/13005/9061)
+UNA APROXIMACIÓN AL CONSUMO DE DROGAS EN PERSONAS CON DISCAPACIDAD:
+En este trabajo se presenta una revisión realizada a partir de búsquedas de referencias bibliográficas en las bases de
+datos documentales de Psychinfo y Scopus, cruzando conceptos relativos al objeto de análisis, discapacidad y consumo de drogas, y tratando de sumar un criterio de priorización de la actualidad de las referencias Se han podido seleccionar un grupo de 39 documentos relevantes desde 1996 que nos han permitido acercarnos al estado de desarrollo de
+la investigación en este campo a nivel internacional. Se presentan conclusiones derivadas de los contenidos encontrados, y entre ellas cabe señalar que el problema de la drogadicción aparece de manera más acusada entre las personas
+con discapacidad que en las que no la tienen. Parece que uno de los problemas de esta realidad deriva de la inaccesibilidad física y conceptual de los programas y servicios en desarrollo que dejan fuera en porcentajes importantes a las
+personas con discapacidad. Por otro lado, la percepción de pensiones por discapacidad parece tener efectos variados
+sobre las personas con discapacidad, de carácter negativo de cara al empleo, de carácter positivo de cara a la participación en tratamientos, y al parecer sin efecto sobre el consumo de sustancias. Finalmente, y de manera más dramática, determinadas características referidas a la discapacidad en conjunción con la drogodependencia se asocian a situaciones de violencia, especialmente de género y a entrar también en el consumo de drogas al ser víctima de la violencia.
