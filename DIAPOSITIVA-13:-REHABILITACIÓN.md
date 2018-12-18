@@ -1,3 +1,4 @@
+[DIAPOSITIVA 13](https://github.com/UR-INFORM-GRADO-ENF/Drogodependencias-rehabilitacion-y-recaidas/blob/master/REHABILITACI%C3%93N.png)
 ![REHABILITACIÓN](https://github.com/UR-INFORM-GRADO-ENF/Drogodependencias-rehabilitacion-y-recaidas/blob/master/REHABILITACI%C3%93N.png)
 
 ETAPAS DEL TRATAMIENTO
