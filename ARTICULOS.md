@@ -96,3 +96,20 @@ consulta directa o través de la lectura de sus textos.
 Como fenómenos de naturaleza social, los resultados aquí presentados están enmarcados
 en un contexto social concreto en el que otras variables, como la edad o el tipo de droga, se
 han tenido en cuenta a la hora de identificar y explicar las diferencias y especificidades.
+
+
+[Árticulo 2](https://idus.us.es/xmlui/bitstream/handle/11441/16955/file_1.pdf)
+
+SITUACIÓN ACTUAL DEL CONSUMO DEL SUSTANCIAS EN LOS ADOLESCENTES ESPAÑOLES: TABACO, ALCOHOL, CANNABIS Y OTRAS DROGAS ILEGALES.
+El hecho de que el consumo de sustancias por parte de los jóvenes sea
+un asunto de mucho interés en la sociedad ha provocado que cada vez
+existan más estudios que aportan datos sobre el tema, hasta el punto de
+existir actualmente una gran cantidad de datos epidemiológicos parcelados, con falta de coherencia y sin relación entre ellos. Ante esta situación,
+este artículo propone un análisis integrado de la situación actual en el
+consumo de alcohol, tabaco, cannabis y otras drogas ilegales por parte de
+los jóvenes españoles. En este discurso se expone además la influencia de
+factores sociales, culturales y políticos, es decir, de factores que podrían
+ser responsables tanto de la disminución o estabilización en el consumo
+de algunas sustancias como del aumento en otras. Al hilo de esta explicación, se proponen algunas recomendaciones para la prevención del
+consumo de sustancias de los jóvenes españoles.
+Palabras clave: tabaco, alcohol, cannabis, drogas ilegales, adolescencia.
