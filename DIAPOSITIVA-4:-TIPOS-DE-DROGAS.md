@@ -1,4 +1,4 @@
-![TIPOS DE DROGAS](https://github.com/UR-INFORM-GRADO-ENF/Drogodependencias-rehabilitacion-y-recaidas/blob/master/TIPOS%20DE%20DROGAS.png)[Diapositiva 4](https://github.com/UR-INFORM-GRADO-ENF/Drogodependencias-rehabilitacion-y-recaidas/blob/master/TIPOS%20DE%20DROGAS.png)
+[DIAPOSTIVA 4](https://github.com/UR-INFORM-GRADO-ENF/Drogodependencias-rehabilitacion-y-recaidas/blob/master/TIPOS%20DE%20DROGAS.png)![TIPOS DE DROGAS](https://github.com/UR-INFORM-GRADO-ENF/Drogodependencias-rehabilitacion-y-recaidas/blob/master/TIPOS%20DE%20DROGAS.png)
 
 Hay tres tipos de drogas, las depresivas, las estimulantes y las alucinógenas. 
 
