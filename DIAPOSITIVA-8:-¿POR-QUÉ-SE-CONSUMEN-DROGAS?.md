@@ -1,2 +1,4 @@
 [DIAPOSITIVA 8](https://github.com/UR-INFORM-GRADO-ENF/Drogodependencias-rehabilitacion-y-recaidas/blob/master/POR%20QU%C3%89%20SE%20CONSUMEN%20DROGAS.png)
 ![¿Por qué se consumen drogas?](https://github.com/UR-INFORM-GRADO-ENF/Drogodependencias-rehabilitacion-y-recaidas/blob/master/POR%20QU%C3%89%20SE%20CONSUMEN%20DROGAS.png)
+
+Las drogas se pueden consumir por diferentes razones. Por un lado, puede que sea por influencia social, dependiendo de la cultura y el entorno. Además, muchas personas consumen simplemente por curiosidad, mientras que otras muchas por gusto. Por otro lado, puede que se consuman para evadirse de los problemas y olvidar las preocupaciones.
