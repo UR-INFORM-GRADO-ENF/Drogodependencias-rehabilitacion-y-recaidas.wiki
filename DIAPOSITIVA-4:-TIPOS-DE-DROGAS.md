@@ -22,13 +22,21 @@ Con una dosis excesiva, se pierde la conciencia. A largo plazo, produce unos efe
 o	Efectos del alcohol:
 
 CERVEZA DE 33cl	EFECTOS TÍPICOS
+
 2 (0,05%)	Capacidad para juzgar, reduce la capacidad para pensar y para el autocontrol, liberar tensión.
+
 3 (0,08%)	Minimiza la tensión, sensación de alegría e inhibición del día a día.
+
 4 (0,10%)	Se ven afectados los movimientos involuntarios, dificultad para andar, dificultad para hablar.
+
 7 (0,20%)	Aumenta la agresividad, las posibilidades de un accidente de tráfico, inestabilidad emocional, incoherencia.
+
 9 (0,30%)	Las partes más profundas del encéfalo se ven afectadas, vista difuminada.
+
 12 (0,40%)	Imposibilidad para hacer actividades deseadas, te duermes, parecido a la anestesia.
+
 15 (0,50%)	Comatoso, respiración y latidos del corazón anestesiados, peligro de muerte.
+
 
 o	Barbitúricos: Se utilizan para disminuir el estrés y para inducir el sueño. Son peligrosos si se mezclan con alcohol, esto puede producir la muerte. Por ejemplo, nembutal.
 
